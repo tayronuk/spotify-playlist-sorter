@@ -1,4 +1,4 @@
-# SpotiSort
+# Spotify Playlist Sorter (SpotiSort)
 
 A web app that sorts your Spotify playlists and saves the new order back to Spotify. You can sort by title, artist, album, release date, date added or duration. Built with Next.js and TypeScript, in English and Turkish.
 
@@ -18,8 +18,8 @@ You need Node.js 20.9 or newer and a Spotify app.
    `http://127.0.0.1:3000/api/auth/callback/spotify`
 2. Install the project:
    ```bash
-   git clone https://github.com/tayronuk/spotisort.git
-   cd spotisort
+   git clone https://github.com/tayronuk/spotify-playlist-sorter.git
+   cd spotify-playlist-sorter
    npm install
    ```
 3. Copy `.env.example` to `.env.local` and fill in the client ID, the client secret and a random `AUTH_SECRET`.
