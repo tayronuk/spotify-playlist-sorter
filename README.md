@@ -1,5 +1,7 @@
 # Spotify Playlist Sorter (SpotiSort)
 
+[Türkçe](README.tr.md)
+
 A web app that sorts your Spotify playlists and saves the new order back to Spotify. You can sort by title, artist, album, release date, date added or duration. Built with Next.js and TypeScript, in English and Turkish.
 
 ![Sorting a playlist by release date](docs/dashboard.png)
